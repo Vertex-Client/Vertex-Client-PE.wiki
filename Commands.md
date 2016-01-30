@@ -40,4 +40,4 @@ _Disables all the hacks at once_
 ***
 
     .js
-_Opens the JavaScrip Console_
+_Opens the JavaScript Console_
