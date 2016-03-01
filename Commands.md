@@ -41,3 +41,8 @@ _Disables all the hacks at once_
 
     .js
 _Opens the JavaScript Console_
+
+***
+
+    .say <message>
+_Sends a chat message even if it starts with a dot_
