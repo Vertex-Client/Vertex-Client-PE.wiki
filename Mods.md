@@ -5,7 +5,7 @@
 ***
 
 ### How to toggle mods
-You can toggle the mods with the following methods:
+You can toggle the mods using the following methods:
 
 **ClickGUI**
 
