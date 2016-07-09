@@ -54,3 +54,8 @@ _Sends a chat message even if it starts with a dot_
 
     .rename <name>
 _Renames the current held item to the given name_
+
+***
+
+    .tp <x> <y> <z>
+_Teleports you to the given coordinates_
