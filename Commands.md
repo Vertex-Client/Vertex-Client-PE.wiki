@@ -3,8 +3,11 @@ _Shows the command list_
 
 ***
 
-    .gm
+    .gamemode
 _Toggles your gamemode_
+
+**Alt**
+`.gm`
 
 ***
 
@@ -46,3 +49,8 @@ _Opens the JavaScript Console_
 
     .say <message>
 _Sends a chat message even if it starts with a dot_
+
+***
+
+    .rename <name>
+_Renames the current held item to the given name_
