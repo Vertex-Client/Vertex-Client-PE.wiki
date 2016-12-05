@@ -12,6 +12,7 @@
 10. Done!
 
 **Toolbox**
+
 1. Make sure you have both Minecraft Pocket Edition and Toolbox installed
 2. Choose the edition you want and download the latest public release (for the normal edition download Vertex_Client_PE.modpkg and for the Air edtion download Vertex_Client_PE_Air.modpkg)
 3. Open Toolbox
