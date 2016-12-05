@@ -1,15 +1,24 @@
 **BlockLauncher**
 
 1. Make sure you have both Minecraft Pocket Edition and BlockLauncher (free or Pro) installed
-2. Download the latest public release (the file name ends with .modpkg)
+2. Choose the edition you want and download the latest public release (for the normal edition download Vertex_Client_PE.modpkg and for the Air edition download Vertex_Client_PE_Air.modpkg)
 3. Open BlockLauncher
 4. Tap on the wrench icon
 5. Select "Manage ModPE Scripts"
 6. Tap on the import button
 7. Select "Local storage"
 8. Search the file and import it into BlockLauncher
-9. Restart BlockLauncher
+9. Wait until Vertex Client PE says it's done downloading and let it restart (this process may not always happen, for example if you've used Vertex Client PE before, if it doesn't happen please restart BlockLauncher yourself)
 10. Done!
 
 **Toolbox**
-Coming soon
+1. Make sure you have both Minecraft Pocket Edition and Toolbox installed
+2. Choose the edition you want and download the latest public release (for the normal edition download Vertex_Client_PE.modpkg and for the Air edtion download Vertex_Client_PE_Air.modpkg)
+3. Open Toolbox
+4. Tap on Launcher Options
+5. Tap on the ModPEs button
+6. Tap on the + button
+7. Search the file you downloaded and select it
+8. Go back to the game
+9. Wait until Vertex Client PE says it's done downloading and let it restart
+10. Done!
