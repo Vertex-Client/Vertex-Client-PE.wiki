@@ -1,3 +1,5 @@
+**BlockLauncher**
+
 1. Make sure you have both Minecraft Pocket Edition and BlockLauncher (free or Pro) installed
 2. Download the latest public release (the file name ends with .modpkg)
 3. Open BlockLauncher
@@ -8,3 +10,6 @@
 8. Search the file and import it into BlockLauncher
 9. Restart BlockLauncher
 10. Done!
+
+**Toolbox**
+Coming soon
