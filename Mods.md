@@ -14,3 +14,7 @@ Open the ClickGUI and tap a mod's button to toggle a mod.
 **Commands**
 
 Use the .t \<module\> command to toggle a mod.
+
+**TabGUI**
+
+**Shortcuts**
