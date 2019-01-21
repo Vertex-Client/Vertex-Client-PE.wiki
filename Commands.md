@@ -19,7 +19,7 @@ _Toggles the specified module_
 
 ***
 
-    .drop [infinite]
+    .drop
 _Drops every item once_
 
 ***
@@ -62,5 +62,16 @@ _Gives you the specified item_
 
 ***
 
-    .w <url>
+    .position
+_Shows the current position of the player in coordinates_
+
+**Alt**
+`.pos`
+
+***
+
+    .website <url>
 _Opens the specified URL in your webbrowser_
+
+**Alt**
+`.web <url>`
