@@ -7,14 +7,14 @@
 ### How to toggle mods
 You can toggle the mods using the following methods:
 
-**ClickGUI**
+* **ClickGUI**
 
-Open the ClickGUI and tap a mod's button to toggle a mod.
+  * Open the ClickGUI and tap a mod's button to toggle a mod.
 
-**Commands**
+* **Commands**
 
-Use the .t \<module\> command to toggle a mod.
+  * Use the .t \<module\> command to toggle a mod.
 
-**TabGUI**
+* **TabGUI**
 
-**Shortcuts**
+* **Shortcuts**
