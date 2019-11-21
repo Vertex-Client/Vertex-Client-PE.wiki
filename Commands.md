@@ -1,3 +1,8 @@
+**_NOTE: the dot should be replaced by whatever command prefix you set in settings._**
+
+***
+
+
     .help [<page>]
 _Shows the command list_
 
