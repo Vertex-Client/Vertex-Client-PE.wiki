@@ -2,7 +2,7 @@
 * BlockLauncher
 * A copy of Minecraft (PE)
 * Android 4.2 or up, stock Android or anything near is recommended (features and icons in the client can work/look worse on other devices)
-* About 0.25 MB of space for Vertex plus 32 MB for BlockLauncher (and even more for Minecraft)
+* At least about 0.25 MB of space for Vertex plus 32 MB for BlockLauncher (and even more for Minecraft)
 
 **Installation on BlockLauncher (as of today)**
 
