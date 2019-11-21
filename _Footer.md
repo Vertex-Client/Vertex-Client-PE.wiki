@@ -1,1 +1,1 @@
-[Website](http://Vertex-Client.github.io/)
+[Website](http://VertexClient.net/)
