@@ -13,7 +13,7 @@
 5. Select "Manage ModPE Scripts"
 6. Tap on the import button
 7. Select "Local storage"
-8. Search the file and import it into BlockLauncher
+8. Search the modpkg file and import it into BlockLauncher
 9. Wait until Vertex Client PE says it's done downloading and let it restart (this process may not always happen, for example if you've used Vertex Client PE before, if it doesn't happen please restart BlockLauncher yourself)
 10. Done!
 
