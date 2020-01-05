@@ -9,7 +9,7 @@
 _NOTE: Immersive/fullscreen mode is currently not supported with Vertex on BlockLauncher, the client will look and work better if you disable it in BlockLauncher's settings._
 
 1. Make sure you have both Minecraft Pocket Edition and BlockLauncher (free or Pro) installed
-2. Choose the edition you want and download the latest public release (for the normal edition download Vertex_Client_PE.modpkg)
+2. Choose the edition you want and download the latest public release underneath 'Assets' (for the normal edition download Vertex_Client_PE.modpkg)
 3. Open BlockLauncher
 4. Tap on the wrench icon
 5. Select "Manage ModPE Scripts"
